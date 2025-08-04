@@ -1,0 +1,12 @@
+[
+    {
+        "document": {
+            "document_id": "1",
+            "document_title": "Medical_Certificate.png",
+            "has_document_properties": {
+                "error": "Could not parse JSON",
+                "raw_text": "Based on the handwritten document, the output in Reltio_Json format would be:\n\n[\n    {\n    \"crosswalks\": [\n        {\n        \"value\": \"SD_52893290-e8e9-4791-a589-e536b5d9b278\",\n        \"type\": \"configuration/sources/ScanDocuments\"\n        }\n    ],\n    \"attributes\": {\n        \"patient_id\": [{\n            \"value\": \"P_8df87ac4-ddd9-4e96-b164-398910730094\"\n        }],\n        \"patient_name\": [{\n            \"value\": \"Alice Johnson\"\n        }],\n        \"address\": [{\n            \"value\": \"789 Oak Avenue, Metropolis NY 10101\"\n        }],\n        \"sex\": [{\n            \"value\": \"Female\"\n        }],\n        \"age\": [{\n            \"value\": 34\n        }],\n        \"DoctorInfo\": [{\n            \"value\": {\n                \"doctor_id\": [{\n                    \"value\": \"D_e9bb6aff-29bb-4111-86f6-e82046ea998e\"\n                }],\n                \"doctor_name\": [{\n                    \"value\": \"Dr Robert Brown\"\n                }],\n                \"address\": [{\n                    \"value\": \"321 Pine street, Metropolis, NY, 10101\"\n                }],\n                \"qualification\": [{\n                    \"value\": \"MD\"\n                }],\n                \"speciality\": [{\n                    \"value\": \"Pulmonology\"\n                }],\n                \"phone\": [{\n                    \"value\": \"(555) 98745543\"\n                }]\n            },\n            \"refEntity\": {\n                \"type\": \"configuration/entityTypes/DoctorInfo\",\n                \"crosswalks\": [{\n                    \"type\": \"configuration/sources/ScanDocuments\",\n                    \"value\": \"PD_3b4c34e3-3f45-4b63-a61c-db5959c7333c\"\n                }]\n            },\n            \"refRelation\": {\n                \"type\": \"configuration/relationTypes/is_diagnosed_by\"\n            }\n        }]\n    },\n    \"type\": \"configuration/entityTypes/PatientInfo\"\n    }\n]"
+            }
+        }
+    }
+]

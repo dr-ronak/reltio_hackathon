@@ -1,0 +1,86 @@
+[
+    {
+        "crosswalks": [
+            {
+                "value": "SD_52893290-e8e9-4791-a589-e536b5d9b278",
+                "type": "configuration/sources/ScanDocuments"
+            }
+        ],
+        "attributes": {
+            "patient_id": [
+                {
+                    "value": "P_8df87ac4-ddd9-4e96-b164-398910730094"
+                }
+            ],
+            "patient_name": [
+                {
+                    "value": "Alice Johnson"
+                }
+            ],
+            "address": [
+                {
+                    "value": "789 Oak Avenue, Metropolis NY 10101"
+                }
+            ],
+            "sex": [
+                {
+                    "value": "Female"
+                }
+            ],
+            "age": [
+                {
+                    "value": 34
+                }
+            ],
+            "DoctorInfo": [
+                {
+                    "value": {
+                        "doctor_id": [
+                            {
+                                "value": "D_e9bb6aff-29bb-4111-86f6-e82046ea998e"
+                            }
+                        ],
+                        "doctor_name": [
+                            {
+                                "value": "Dr Robert Brown"
+                            }
+                        ],
+                        "address": [
+                            {
+                                "value": "321 Pine street, Metropolis, NY, 10101"
+                            }
+                        ],
+                        "qualification": [
+                            {
+                                "value": "MD"
+                            }
+                        ],
+                        "speciality": [
+                            {
+                                "value": "Pulmonology"
+                            }
+                        ],
+                        "phone": [
+                            {
+                                "value": "(555) 98745543"
+                            }
+                        ]
+                    },
+                    "refEntity": {
+                        "type": "configuration/entityTypes/DoctorInfo",
+                        "crosswalks": [
+                            {
+                                "type": "configuration/sources/ScanDocuments",
+                                "value": "PD_3b4c34e3-3f45-4b63-a61c-db5959c7333c"
+                            }
+                        ]
+                    },
+                    "refRelation": {
+                        "type": "configuration/relationTypes/is_diagnosed_by"
+                    }
+                }
+            ]
+        },
+        "type": "configuration/entityTypes/PatientInfo"
+    }
+]
